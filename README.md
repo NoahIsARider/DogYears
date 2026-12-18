@@ -1,4 +1,5 @@
 # DogYears
+<img width="2172" height="724" alt="Misty Marshland_ Dog Years" src="https://github.com/user-attachments/assets/aa0ef4d9-cf80-478f-9a40-af7bd3de82e7" />
 
 A playable first-person narrative game about the afternoons after a loss.
 
