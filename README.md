@@ -147,3 +147,14 @@ Blender renders are material reviews. Delivery screenshots come from the running
 - [National Gallery: Hammershøi, Interior](https://www.nationalgallery.org.uk/paintings/vilhelm-hammershoi-interior) — restraint, empty space and muted light.
 
 Original story, layout and interaction work is combined with [Poly Haven CC0 art](https://polyhaven.com/license); see the detailed credits. No Edith Finch assets, interface artwork, dialogue or music are included. Sounds are synthesized locally and start only after entering the game. Bundled fonts include their OFL licenses under `public/fonts`.
+
+## Licence
+
+DogYears ships under two licenses, split by what the file is.
+
+| What | License | Terms |
+| --- | --- | --- |
+| **Source code** — `src/*.js`, `src/forest/*.js`, `*.html`, `tools/`, `tests/`, `serve.mjs`, `desktop-app/` | [MIT](LICENSE) | use, modify and commercialise freely; keep the copyright notice |
+| **Artwork and story content** — `public/forest/`, `public/models/`, `public/environment/`, `public/art/`, `public/icons/`, `screenshots/`, `docs/`, the DogYears name, and the screenplay, memories, episodes, journal and all story text in `src/story.js`, `src/memories.js`, `src/story-world.js`, `src/forest/` and `docs/STORY.md` | [All rights reserved](ARTWORK-LICENSE.md) | no reuse, redistributing, derivative works, commercial use or model training without written permission |
+
+The Poly Haven assets stay CC0 and the fonts stay under the SIL OFL — see [THIRD_PARTY_ART.md](THIRD_PARTY_ART.md) and `public/fonts/`. Looking at the art and quoting a short excerpt with credit is fine; open an issue for permission to do anything else. See [ARTWORK-LICENSE.md](ARTWORK-LICENSE.md) for the exact scope and terms.
