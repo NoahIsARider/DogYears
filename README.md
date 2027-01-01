@@ -25,6 +25,10 @@ A playable first-person narrative game about the afternoons after a loss.
 
 ![An ending](screenshots/08-ending.jpg)
 
+## A place to remember
+
+From the title screen, choose **A place to remember**. Pick the cup, collar or gate and write a short note. Each object has one local save slot, separate from story progress. Saving replaces its previous note in this browser profile. Download a 1440 × 900 PNG of the preview to keep a copy. This does not publish anything. Erasing a note does not delete downloaded images.
+
 ## Watching it
 
 <table>
